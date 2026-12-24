@@ -4,6 +4,8 @@ Team T18 Big Data Engineering project. The application replays the UCI Online Re
 
 ## Architecture
 
+![System architecture: Excel data flows through a Scala producer, Kafka and Spark into MongoDB, then to a Next.js dashboard](ECommerce_System_Architecture.png)
+
 ```text
 UCI Online Retail.xlsx -> Scala/Apache POI producer -> Kafka: retail-transactions
  -> Spark Structured Streaming -> MongoDB hourly_sales
